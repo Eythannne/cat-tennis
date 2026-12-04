@@ -14,9 +14,9 @@
     const RAQUETTE = 32;          // demi-largeur de la zone de frappe
     const BALLE_R  = 6;
     const VITESSE_JOUEUR = 460;   // déplacement du joueur (unités / s)
-    const VITESSE_DEPART = 150;   // vitesse de la balle au premier échange
-    const VITESSE_MAX    = 400;
-    const ACCELERATION   = 1.02;  // ×2 % à chaque échange réussi
+    const VITESSE_DEPART = 290;   // vitesse de la balle au premier échange
+    const VITESSE_MAX    = 860;
+    const ACCELERATION   = 1.055; // ×5,5 % à chaque échange réussi
     const ANGLE_MAX      = 55 * Math.PI / 180;
     const ECHELLE_PERSO  = 1.25;  // taille des personnages sur le court (la raquette couvre la zone de frappe)
 
